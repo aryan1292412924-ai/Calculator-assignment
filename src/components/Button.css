@@ -1,0 +1,63 @@
+button {
+    min-height: 60px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #030405;
+    color: #08090b;
+}
+
+button.clear {
+    background: #090502;
+}
+
+button.delete {
+    background: #0a0503;
+    color: rgb(10, 7, 7);
+}
+
+button.operator {
+    background: #457b9d;
+    color: white;
+}
+
+button.equals {
+    background: #2a9d8f;
+    color: white;
+}
+
+button.zero {
+    grid-column: span 2;
+}
+
+button {
+    background: #417b81;
+    color: rgb(253, 251, 251);
+    border: 1px solid #3C4748;
+    border-radius: 16px;
+}
+
+button.clear {
+    background: #06262a;
+    color: rgb(248, 245, 245);
+}
+
+button.delete {
+    background: #06262a;
+    color: #f9f9f9;
+}
+
+button.operator {
+    background: #06262a;
+    color: #f9f8f8;
+}
+
+button.equals {
+    background: #06262a;
+    color: #f7f7f8;
+}
+button {
+  border-radius: 16px;
+}
